@@ -1,0 +1,122 @@
+nnftri_foods:
+  defaults:
+    levels: [1]
+    aspects: [item_key]
+    column_names: [Item]
+
+  items:
+    bread:
+      level: 1
+      daily_recommended_volume: 290
+      daily_recommended_volume_economic: 300
+      code: {start: 11_141, end: 11_154}
+
+    rice:
+      level: 1
+      daily_recommended_volume: 70
+      daily_recommended_volume_economic: 50
+      code: {start: 11_111, end: 11_119}
+
+    pasta:
+      level: 1
+      daily_recommended_volume: 25
+      daily_recommended_volume_economic: 30
+      code: {start: 11_164, end: 11_166}
+
+    pulses:
+      level: 1
+      daily_recommended_volume: 30
+      daily_recommended_volume_economic: 30
+      code: {start: 11_760, end: 11_770}
+
+    potato:
+      level: 1
+      daily_recommended_volume: 70
+      daily_recommended_volume_economic: 70
+      code: 11_731
+
+    selected_vegetables:
+      level: 1
+      daily_recommended_volume: 300
+      daily_recommended_volume_economic: 300
+      code:
+        - 11_711  # lettuce
+        - 11_713  # sabzi_khordan
+        - 11_721  # cucumber
+        - 11_722  # cucurbita
+        - 11_724  # tomato
+        - 11_732  # onion
+        - 11_734  # carrot
+
+    selected_fruits:
+      level: 1
+      daily_recommended_volume: 200
+      daily_recommended_volume_economic: 200
+      code:
+        - 11_611  # apple
+        - 11_621  # banana_and_coconut
+        - 11_631  # orange
+        - 11_632  # tangerine
+        - 11_642  # watermelon
+
+    red_meat:
+      level: 1
+      daily_recommended_volume: 30
+      daily_recommended_volume_economic: 20
+      code:
+        - 11_211  # sheep_and_goat_meat
+        - 11_212  # beef
+
+    chicken:
+      level: 1
+      daily_recommended_volume: 50
+      daily_recommended_volume_economic: 45
+      code:
+        - 11_231  # factory_chicken_meat
+        - 11_232  # non_factory_chicken_meat
+    
+    fish:
+      level: 1
+      daily_recommended_volume: 10
+      daily_recommended_volume_economic: 5
+      code: {start: 11_311, end: 11_317}
+
+    egg:
+      level: 1
+      daily_recommended_volume: 40
+      daily_recommended_volume_economic: 45
+      code:
+        - 11_441  # factory_farmed_hen_egg
+        - 0114_42  # non_factory_farmed_hen_egg
+
+    dairy:
+      level: 1
+      daily_recommended_volume: 300
+      daily_recommended_volume_economic: 300
+      code:
+        - 11_411  # pasteurized_milk
+        - 11_412  # unpasteurized_milk
+        - 11_421  # unpasteurized_cream
+        - 11_422  # pasteurized_cream
+        - 11_424  # pasteurized_yogurt
+        - 11_425  # unpasteurized_yogurt
+        - 11_427  # ordinary_doogh
+        - 11_428  # pasteurized_cheese
+        - 11_429  # unpasteurized_cheese
+
+    vegetable_oil:
+      level: 1
+      daily_recommended_volume: 35
+      daily_recommended_volume_economic: 40
+      code:
+        - 11_531  # solid_vegetable_oils_and_margarine
+        - 11_532  # olive_oil
+        - 11_533  # other_liquid_vegetable_oils
+
+    sugar:
+      level: 1
+      daily_recommended_volume: 30
+      daily_recommended_volume_economic: 30
+      code:
+        - 11_811  # cube_sugar
+        - 11_812  # other_sugars

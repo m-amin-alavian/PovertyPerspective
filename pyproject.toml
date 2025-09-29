@@ -1,0 +1,21 @@
+[project]
+name = "poverty-perspective"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "altair>=5.5.0",
+    "bssir",
+    "hbsir[notebook]>=0.6.3",
+    "jupyter-bokeh>=4.0.5",
+    "lxml>=6.0.2",
+    "panel>=1.8.1",
+    "polars>=1.33.1",
+    "requests>=2.32.5",
+    "watchfiles>=1.1.0",
+]
+
+[tool.uv.sources]
+bssir = { git = "https://github.com/Iran-Open-Data/BSSIR" }
+hbsir = { git = "https://github.com/Iran-Open-Data/HBSIR" }
